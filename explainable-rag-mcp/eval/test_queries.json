@@ -1,0 +1,12 @@
+[
+  {"query":"Why are customers unhappy about delayed shipping and tracking?","expected_relevant_chunk_ids":["fb-001::chunk-000","fb-002::chunk-000"]},
+  {"query":"Are refunds taking too long?","expected_relevant_chunk_ids":["fb-006::chunk-000","fb-007::chunk-000"]},
+  {"query":"What battery life problems are customers reporting?","expected_relevant_chunk_ids":["fb-011::chunk-000","fb-012::chunk-000"]},
+  {"query":"How helpful is customer support?","expected_relevant_chunk_ids":["fb-016::chunk-000","fb-017::chunk-000","fb-019::chunk-000"]},
+  {"query":"Does the mobile app crash or freeze?","expected_relevant_chunk_ids":["fb-021::chunk-000","fb-022::chunk-000"]},
+  {"query":"Are there duplicate charges or fees?","expected_relevant_chunk_ids":["fb-026::chunk-000","fb-027::chunk-000"]},
+  {"query":"How is international delivery tracking?","expected_relevant_chunk_ids":["fb-003::chunk-000"]},
+  {"query":"Did customers receive damaged replacement products?","expected_relevant_chunk_ids":["fb-013::chunk-000"]},
+  {"query":"What feedback mentions slow email replies?","expected_relevant_chunk_ids":["fb-018::chunk-000"]},
+  {"query":"Are customers warned before subscription renewal?","expected_relevant_chunk_ids":["fb-028::chunk-000"]}
+]

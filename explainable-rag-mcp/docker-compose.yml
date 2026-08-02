@@ -1,0 +1,29 @@
+services:
+  app:
+    build: .
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OLLAMA_URL: http://ollama:11434/api/generate
+      AUDIT_LOG_PATH: /app/runtime/audit_log.jsonl
+    stdin_open: true
+    volumes:
+      - rag_cache:/app/.cache
+      - rag_runtime:/app/runtime
+    depends_on:
+      ollama:
+        condition: service_started
+        required: false
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local"]
+    volumes:
+      - ollama_models:/root/.ollama
+    ports:
+      - "11434:11434"
+
+volumes:
+  rag_cache:
+  rag_runtime:
+  ollama_models:
